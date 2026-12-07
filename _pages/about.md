@@ -21,7 +21,7 @@ Hello! I’m Zhongcheng Zhang (张忠诚), a Postdoctoral Fellow at the [Univers
 
 My research interests lie in compilers, computer architecture, and computer systems, with a current focus on compilers and runtime systems for fully homomorphic encryption (FHE).
 
-💡 Research Philosophy
+# 💡 Research Philosophy
 
 > The limits of my language mean the limits of my world.
 > 
