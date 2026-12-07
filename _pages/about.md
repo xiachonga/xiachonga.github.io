@@ -17,11 +17,26 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hello! I’m Zhongcheng Zhang(张忠诚), a phd student at the [Institute of Computing Technology, Chinese Academy of Sciences](http://www.ict.ac.cn/), advised by Prof. [Xiaobing Feng](http://www.ict.ac.cn/sourcedb/cn/jssrck/200909/t20090917_2496613.html). And I am lucky to work with and advised by Prof. [Ying Liu](http://www.ict.ac.cn/sourcedb/cn/jssrck/202201/t20220111_6338879.html) and [Jingling Xue](https://www.cse.unsw.edu.au/~jingling/).
+Hello! I’m Zhongcheng Zhang (张忠诚), a Postdoctoral Fellow at the [University of New South Wales (UNSW)](https://www.unsw.edu.au/), where I work with Prof. [Jingling Xue](https://www.cse.unsw.edu.au/~jingling/). I received my Ph.D. from [Institute of Computing Technology, Chinese Academy of Sciences](http://www.ict.ac.cn/), under the supervision of Prof. [Xiaobing Feng](http://www.ict.ac.cn/sourcedb/cn/jssrck/200909/t20090917_2496613.html) and [Ying Liu](http://www.ict.ac.cn/sourcedb/cn/jssrck/202201/t20220111_6338879.html).
 
-My research interest includes compiler and computer architecture. Recently, I am focusing on **Fully Homomorphic Encryption(FHE) compilers**. 
+My research interests lie in compilers, computer architecture, and computer systems, with a current focus on compilers and runtime systems for fully homomorphic encryption (FHE).
+
+💡 Research Philosophy
+
+> The limits of my language mean the limits of my world.
+> 
+> — Ludwig Wittgenstein, Tractatus Logico-Philosophicus, 5.6
+
+I view computer science as the art of managing complexity through abstraction. Yet abstractions do more than hide details—they serve as the languages through which we express, structure, and reason about computation. The semantic expressiveness of an abstraction thus shapes the boundaries of its optimization space.
+
+My research is driven by concrete optimization problems rather than confined to existing abstraction boundaries, particular layers of the computing stack, or specific optimization techniques. I seek to rethink and design abstractions within and across layers of the computing stack to expose previously hidden semantics and unlock new optimization opportunities.
+
+Ultimately, my goal is not merely to find better solutions within an existing optimization space, but to expand the optimization space itself through principled abstraction design.
+
 
 # 📝 Publications 
+- **SlotFit: Throughput-Oriented Packing for FHE Transformer Inference under Dynamic Inputs**<br> by Yuechen Mu, Guangli Li, Qihan Cai, **Zhongcheng Zhang**, Qiuchu Yu, Xiaobing Feng, Huimin Cui and Jingling Xue. 23rd Annual IEEE/ACM International Symposium on Code Generation and Optimization (**CGO**), 2027.
+- **HaloED: Halo-Preserving Encrypted CNN Encoder-Decoder Inference under CKKS.**<br> by Qihan Cai, Guangli Li, Yibing Xu, Yuechen Mu, Qiuchu Yu, **Zhongcheng Zhang** and Jingling Xue. 23rd Annual IEEE/ACM International Symposium on Code Generation and Optimization (**CGO**), 2027.
 - **Qiwu: Exploiting Ciphertext-Level SIMD Parallelism in Homomorphic Encryption Programs**<br>
 by **Zhongcheng Zhang**, Ying Liu, Yuyang Zhang, Zhenchuan Chen, Jiacheng Zhao, XiaoBing Feng, Huimin Cui and Jingling Xue. 21st Annual IEEE/ACM International Symposium on Code Generation and Optimization (**CGO**), 2025.
 - **OCCAMY: Elastically Sharing an On-chip SIMD Co-processor Across Multiple Cores**<br>
@@ -30,6 +45,9 @@ by **Zhongcheng Zhang**, Yan Ou, Ying Liu, Chenxi Wang, Yongbin Zhou, Xiaoyu Wan
 by Zhikun Wu, Yangjun Wu, Ying Liu, Honghui Shang, Yingxiang Gao, **Zhongcheng Zhang**, Yuyang Zhang, Yingchi Long, Xiaobing Feng, Huimin Cui. International Conference for High Performance Computing, Networking, Storage and Analysis (**SC**), 2023.
 - **OpenCL-Accelerated First-Principles All-Electron Quantum Perturbation Calculations on HPC Resources** <br>
 by Zhikun Wu, Honghui Shang, Yangjun Wu, **Zhongcheng Zhang**, Ying Liu, Yuyang Zhang, Yucheng Ouyang, Huimin Cui, Xiaobing Feng. Theoretical and Computational Chemistry, 2023.
+
+# 📋 Academic Service
+- **2027:** CC, ISSTA (Program Committee Member).
 
 # 🎖 Honors and Awards
 - *2024*, Excellent Teaching Assistant.
@@ -40,10 +58,6 @@ by Zhikun Wu, Honghui Shang, Yangjun Wu, **Zhongcheng Zhang**, Ying Liu, Yuyang 
 - *2019*, School Council Scholarship.
 - *2018*, National First Prize of China Software Cup.
 
-# 📖 Educations
-- *2020.09 - now*, Institute of Computing Technology, Chinese Academy of Sciences. 
-- *2016.09 - 2020.06*, Shandong University of Science and Technology.
-
 <span class='anchor' id='-teaching-experience'></span>
 # 📚Teaching Experience
 - Teaching Assistant, Compilation Principle, University of Chinese Academy of Sciences (Spring 2023)
@@ -51,3 +65,4 @@ by Zhikun Wu, Honghui Shang, Yangjun Wu, **Zhongcheng Zhang**, Ying Liu, Yuyang 
 
 # 💻 Internships
 - *2021.09 - 2022.06*, Huawei, China.
+- *2024.11 - 2026.05*, Ant Group, China.

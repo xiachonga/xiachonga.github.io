@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Zhongcheng Zhang"
-description              : "Programming Languages and Compilers Group. The State Key Lab of Processors, ICT, CAS."
+description              : "Programming Languages and Compilers group. The School of Computer Science and Engineering, UNSW, Sydney."
 repository               : "RayeRen/acad-homepage.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Zhongcheng Zhang"
   avatar           : "images/zzc.png"
-  bio              : "Ph.D. Student"
-  location         : "Beijing, China"
+  bio              : "Postdoctoral Fellow"
+  location         : "Sydney, Australia"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
-  email            : "zhangzhongcheng20s@ict.ac.cn"
+  email            : "zhongcheng.zhang@unsw.edu.au"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
