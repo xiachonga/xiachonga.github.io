@@ -119,7 +119,7 @@ Let the music speak for itself, and enjoy listening!
               font-size: 1.15em;
               font-style: italic;
               line-height: 1.6;">
-    In these things there lies a deep meaning;
+    In these things there lies a deep meaning;<br>
     Yet when we would express it, words suddenly fail us.
   </div>
 
