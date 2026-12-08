@@ -95,7 +95,7 @@ For those curious about its history and cultural significance, I highly recommen
 
 Here are some traditional Guqin pieces I would recommend:
 
-- [Flowing Water (流水)](https://www.youtube.com/watch?v=Ninn-CfAMy8) — From gentle mountain streams to powerful rivers, the music captures the many forms of flowing water. Guan Pinghu's recording was included on the Voyager Golden Records in 1977.
+- [Flowing Water (流水)](https://www.youtube.com/watch?v=Ninn-CfAMy8) — From gentle mountain streams to powerful rivers, the music captures the many forms of flowing water. Pinghu Guan's recording was included on the Voyager Golden Records in 1977.
 
 - [Drunken Ecstasy (酒狂)](https://www.youtube.com/watch?v=6lk918gBiXA) — Wild yet composed, expressing the desire to escape worldly troubles while remaining true to oneself.
 
@@ -130,8 +130,8 @@ Happy listening!
   <div style="font-size: 0.85em;
               color: #777;
               margin-top: 0.6em;">
-    — Tao Yuanming (陶渊明), <em>Drinking Wine V</em>,
-    translated by Arthur Waley (1918)
+    — Yuanming Tao (陶渊明), <em>Drinking Wine V</em>,
+    translated by Arthur Waley
   </div>
 
 </div>
