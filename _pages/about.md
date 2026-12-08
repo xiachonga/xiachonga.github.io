@@ -109,7 +109,7 @@ Here are some traditional Guqin pieces I would recommend:
 
 - [Autumn Thoughts at Dongting Lake (洞庭秋思)](https://www.youtube.com/watch?v=ElmR3VDY-44) — Evokes the vast autumn scenery of Dongting Lake and a sense of deep contemplation.
 
-If traditional guqin music feels unfamiliar to your ears, try a modern arrangement instead—such as [Unsullied (不染)](https://www.youtube.com/watch?v=h0AAFhx3RmA), which has attracted over 18 million views on YouTube. The way this music touches people across languages and cultures is a beautiful reminder that while **language shapes the world we can reason about, it can never fully capture everything we experience.**
+If traditional guqin music feels unfamiliar to your ears, try a modern arrangement instead—such as [Unsullied (不染)](https://www.youtube.com/watch?v=h0AAFhx3RmA), which has attracted over 18 million views on YouTube. The way this music touches people across languages and cultures is a beautiful reminder that **while language shapes the world we can reason about, it can never fully capture everything we experience.**
 
 Let the music speak for itself, and enjoy listening!
 
