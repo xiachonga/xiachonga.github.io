@@ -89,32 +89,6 @@ by Zhikun Wu, Honghui Shang, Yangjun Wu, **Zhongcheng Zhang**, Ying Liu, Yuyang 
 
 # 🎶 Beyond Research
 
-<div style="border-left: 4px solid #969da3;
-            border-radius: 2px;
-            padding: 0.5em 1.2em;
-            margin: 1em 0;
-            text-align: left;">
-
-  <div style="font-family: Georgia, serif;
-              font-size: 1.15em;
-              font-style: italic;">
-    In these things there lies a deep meaning;<br>
-    Yet when we would express it, words suddenly fail us.
-  </div>
-
-  <div style="margin-top: 0.5em;">
-    此中有真意，欲辨已忘言。
-  </div>
-
-  <div style="font-size: 0.85em;
-              color: #777;
-              margin-top: 0.6em;">
-    — Tao Yuanming (陶渊明), <em>Drinking Wine V</em>,
-    translated by Arthur Waley (1918)
-  </div>
-
-</div>
-
 If you have made it this far, let me share something beyond computer science, and perhaps even beyond words: the guqin (古琴), an ancient Chinese seven-stringed instrument. Outside of research, I enjoy playing and listening to guqin music as a way to unwind. With a history spanning more than 3,000 years, the guqin holds a special place in Chinese culture. Deeply rooted in philosophy, literature, and intellectual traditions, it has long served as a means of self-cultivation and connecting with nature, expressing what words alone cannot convey.
 
 For those curious about its history and cultural significance, I highly recommend [Qin (古琴的故事)](https://www.silkqin.com/11misc/lindquist.htm) by the Swedish sinologist Cecilia Lindqvist (林西莉), as well as this [interview](https://www.youtube.com/watch?v=fi4K3byuMiI) with her. One of my favorite moments in the interview is her observation that traditional Chinese scholars could be Confucians by day and Taoists by night, fulfilling their responsibilities to society while seeking freedom and tranquility in their inner world.
@@ -136,3 +110,28 @@ Here are some traditional Guqin pieces I would recommend:
 If traditional Guqin music feels a little unfamiliar to your ears, you might enjoy a modern arrangement instead: [Unsullied (不染)](https://www.youtube.com/watch?v=h0AAFhx3RmA), which has attracted over 18 million views on YouTube.
 
 Happy listening!
+
+<div style="border-left: 4px solid #969da3;
+            border-radius: 2px;
+            padding: 0.5em 1.2em;
+            margin: 1em 0;
+            text-align: left;">
+
+  <div style="font-family: Georgia, serif;
+              font-size: 1.15em;
+              font-style: italic;">
+    In these things there lies a deep meaning; Yet when we would express it, words suddenly fail us.
+  </div>
+
+  <div style="margin-top: 0.5em;">
+    此中有真意，欲辨已忘言。
+  </div>
+
+  <div style="font-size: 0.85em;
+              color: #777;
+              margin-top: 0.6em;">
+    — Tao Yuanming (陶渊明), <em>Drinking Wine V</em>,
+    translated by Arthur Waley (1918)
+  </div>
+
+</div>
