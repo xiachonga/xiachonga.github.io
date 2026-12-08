@@ -189,6 +189,20 @@
     }
   }
 
+  .masthead__menu-icon {
+    display: inline-block;
+    overflow: hidden;
+    line-height: 1.25;
+    vertical-align: middle;
+
+    > span {
+      display: block;
+      // Clip the original emoji and keep its silhouette in the link color.
+      filter: drop-shadow(0 2em currentColor);
+      transform: translateY(-2em);
+    }
+  }
+
   button {
     position: absolute;
     height: 100%;

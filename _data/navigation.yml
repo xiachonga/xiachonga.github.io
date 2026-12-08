@@ -23,4 +23,5 @@ main:
 
   - title: ""
     url: "/beyond-research/"
-    icon: "♪♪♪"
+    icon: "🎶"
+    aria_label: "Beyond Research"

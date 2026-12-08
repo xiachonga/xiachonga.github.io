@@ -8,9 +8,9 @@
           {% for link in site.data.navigation.main %}
             <li class="masthead__menu-item">
               <a href="{{ link.url | relative_url }}" target="_self"
-                 {% if link.icon %}class="masthead__menu-icon-link" title="{{ link.title | escape }}" aria-label="{{ link.title | escape }}"{% endif %}>
+                 {% if link.icon %}class="masthead__menu-icon-link" title="{{ link.title | escape }}" aria-label="{{ link.aria_label | default: link.title | escape }}"{% endif %}>
                 {% if link.icon %}
-                  <span aria-hidden="true">{{ link.icon | escape }}</span>
+                  <span class="masthead__menu-icon" aria-hidden="true"><span>{{ link.icon | escape }}</span></span>
                   <span class="masthead__menu-icon-label">{{ link.title | escape }}</span>
                 {% else %}
                   {{ link.title }}
