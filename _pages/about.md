@@ -23,15 +23,20 @@ My research interests lie in compilers, computer architecture, and computer syst
 
 # 💡 Research Philosophy
 
-> The limits of my language mean the limits of my world.
-> 
-> — Ludwig Wittgenstein, Tractatus Logico-Philosophicus, 5.6
+<div style="text-align: center; margin: 2em 0; padding: 0.5em 0;">
+  <div style="font-family: Georgia, serif; font-size: 1.15em; font-style: italic;">
+    “The limits of my language mean the limits of my world.”
+  </div>
+  <div style="font-size: 0.85em; color: #777; margin-top: 0.8em;">
+    — Ludwig Wittgenstein, <em>Tractatus Logico-Philosophicus</em>, 5.6
+  </div>
+</div>
 
-I view computer science as the art of managing complexity through abstraction. Yet abstractions do more than hide details—they serve as the languages through which we express, structure, and reason about computation. The semantic expressiveness of an abstraction thus shapes the boundaries of its optimization space.
+Computer science is often viewed as the art of managing complexity through abstraction. Yet the role of abstraction extends beyond hiding unnecessary details: abstractions are also languages through which we express, structure, and reason about computation. I believe that **the semantic expressiveness of an abstraction shapes the boundaries of its optimization space.**
 
 My research is driven by concrete optimization problems rather than confined to existing abstraction boundaries, particular layers of the computing stack, or specific optimization techniques. I seek to rethink and design abstractions within and across layers of the computing stack to expose previously hidden semantics and unlock new optimization opportunities.
 
-Ultimately, my goal is not merely to find better solutions within an existing optimization space, but to expand the optimization space itself through principled abstraction design.
+Ultimately, my goal is not merely to find better solutions within an existing optimization space, but to **expand the optimization space itself through principled abstraction design.**
 
 
 # 📝 Publications 
