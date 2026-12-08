@@ -17,13 +17,13 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hello! I’m Zhongcheng Zhang (张忠诚), a Postdoctoral Fellow at the [University of New South Wales (UNSW)](https://www.unsw.edu.au/), where I work with Prof. [Jingling Xue](https://www.cse.unsw.edu.au/~jingling/). I received my Ph.D. from [Institute of Computing Technology, Chinese Academy of Sciences](http://www.ict.ac.cn/), under the supervision of Prof. [Xiaobing Feng](http://www.ict.ac.cn/sourcedb/cn/jssrck/200909/t20090917_2496613.html) and [Ying Liu](http://www.ict.ac.cn/sourcedb/cn/jssrck/202201/t20220111_6338879.html).
+Hello! I’m Zhongcheng Zhang (张忠诚), a Postdoctoral Fellow at the [University of New South Wales (UNSW)](https://www.unsw.edu.au/), where I work with Prof. [Jingling Xue](https://www.cse.unsw.edu.au/~jingling/). I received my Ph.D. from the[Institute of Computing Technology, Chinese Academy of Sciences](http://www.ict.ac.cn/), under the supervision of Prof. [Xiaobing Feng](http://www.ict.ac.cn/sourcedb/cn/jssrck/200909/t20090917_2496613.html) and [Ying Liu](http://www.ict.ac.cn/sourcedb/cn/jssrck/202201/t20220111_6338879.html).
 
 My research interests lie in compilers, computer architecture, and computer systems, with a current focus on compilers and runtime systems for fully homomorphic encryption (FHE).
 
 # 💡 Research Philosophy
 
-<div style="text-align: center; margin: 2em 0; padding: 0.5em 0;">
+<div style="text-align: center; margin: 1em 0; padding: 0.5em 0;">
   <div style="font-family: Georgia, serif; font-size: 1.15em; font-style: italic;">
     “The limits of my language mean the limits of my world.”
   </div>
