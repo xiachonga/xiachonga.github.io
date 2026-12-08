@@ -87,7 +87,7 @@ by Zhikun Wu, Honghui Shang, Yangjun Wu, **Zhongcheng Zhang**, Ying Liu, Yuyang 
 - **2021.09 – 2022.06**, Research Intern, Huawei.
 - **2016.09 – 2020.06**, Bachelor's Degree, SDUST.
 
-# 📜 Beyond Research
+# 🎶 Beyond Research
 
 If you have made it this far, let me share something beyond computer science: the Guqin (古琴), an ancient Chinese seven-stringed instrument that I enjoy playing.
 
@@ -101,7 +101,7 @@ Here are some traditional Guqin pieces I would recommend:
 
 - [**Drunken Ecstasy (酒狂)**](https://www.youtube.com/watch?v=6lk918gBiXA) — Wild yet composed, expressing the desire to escape worldly troubles while remaining true to oneself.
 
-- [**Wild Geese Descending on the Sandbank (平沙落雁)**](https://www.youtube.com/watch?v=WkGHBT0F-O4) — Embodies the traditional Guqin aesthetic of purity, subtlety, simplicity, and depth (清微淡远).
+- [**Wild Geese Descending on the Sandbank (平沙落雁)**](https://www.youtube.com/watch?v=WkGHBT0F-O4) — Embodies the traditional Guqin aesthetic of purity, subtlety, simplicity, and depth.
 
 - [**The Drunken Fisherman's Evening Song (醉渔唱晚)**](https://www.youtube.com/watch?v=B16g4yRKahA) — Lively and free-spirited, capturing the carefree life of a fisherman singing at dusk.
 
