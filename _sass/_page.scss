@@ -118,20 +118,18 @@
   }
 }
 
-.page__content--with-background {
-  position: relative;
+.has-page-background {
   isolation: isolate;
 
   .page__backdrop {
-    position: absolute;
-    inset: 0 0 auto;
+    position: fixed;
+    inset: 0;
     z-index: -1;
     width: 100%;
-    max-width: 55rem;
-    margin: 0 auto;
-    opacity: 0.08;
-    -webkit-mask-image: radial-gradient(ellipse at 50% 56%, #000 36%, transparent 71%);
-    mask-image: radial-gradient(ellipse at 50% 56%, #000 36%, transparent 71%);
+    height: 100%;
+    object-fit: cover;
+    object-position: center 72%;
+    opacity: 0.25;
     pointer-events: none;
   }
 }

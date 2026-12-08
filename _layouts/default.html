@@ -9,7 +9,10 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body{% if page.background_image %} class="has-page-background"{% endif %}>
+    {% if page.background_image %}
+      <img class="page__backdrop" src="{{ page.background_image | relative_url }}" alt="" decoding="async">
+    {% endif %}
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
@@ -20,10 +23,7 @@ layout: compress
       <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
         {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
         <div class="page__inner-wrap">
-          <section class="page__content{% if page.background_image %} page__content--with-background{% endif %}" itemprop="text">
-            {% if page.background_image %}
-              <img class="page__backdrop" src="{{ page.background_image | relative_url }}" alt="" decoding="async">
-            {% endif %}
+          <section class="page__content" itemprop="text">
             {{ content }}
           </section>
         </div>
