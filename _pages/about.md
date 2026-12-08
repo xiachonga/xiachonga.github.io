@@ -19,7 +19,7 @@ redirect_from:
 
 Hello! I’m Zhongcheng Zhang (张忠诚), a Postdoctoral Fellow at the [University of New South Wales (UNSW)](https://www.unsw.edu.au/), where I work with Prof. [Jingling Xue](https://www.cse.unsw.edu.au/~jingling/). I received my Ph.D. from the    [Institute of Computing Technology, Chinese Academy of Sciences](http://www.ict.ac.cn/), under the supervision of Prof. [Xiaobing Feng](http://www.ict.ac.cn/sourcedb/cn/jssrck/200909/t20090917_2496613.html) and [Ying Liu](http://www.ict.ac.cn/sourcedb/cn/jssrck/202201/t20220111_6338879.html).
 
-My research interests lie in compilers, computer architecture, and computer systems, with a current focus on compilers and runtime systems for fully homomorphic encryption (FHE).
+My research aims to optimize computation and resource utilization across the software–hardware stack through compiler and system design. My current research focuses on **compilers and runtime systems for fully homomorphic encryption (FHE).**
 
 # 💡 Research Philosophy
 
@@ -63,22 +63,25 @@ by Zhikun Wu, Yangjun Wu, Ying Liu, Honghui Shang, Yingxiang Gao, **Zhongcheng Z
 by Zhikun Wu, Honghui Shang, Yangjun Wu, **Zhongcheng Zhang**, Ying Liu, Yuyang Zhang, Yucheng Ouyang, Huimin Cui, Xiaobing Feng. Theoretical and Computational Chemistry, 2023.
 
 # 📋 Academic Service
-- **2027:** CC, ISSTA (Program Committee Member).
+**Program Committee Member**
+- **2027:** [CC](https://conf.researchr.org/home/CC-2027), [ISSTA](https://conf.researchr.org/home/issta-2027).
 
 # 🎖 Honors and Awards
 - *2024*, Excellent Teaching Assistant.
 - *2023*, National Scholarship for Doctoral Students.
 - *2023*, Top 100 Chips achievements: Chip100 (2022-2023).
-- *2022/2023*, Merit Student/Pacemaker to Merit Student.
 - *2020*, Outstanding Graduate of Shandong Province.
 - *2019*, School Council Scholarship.
 - *2018*, National First Prize of China Software Cup.
 
 <span class='anchor' id='-teaching-experience'></span>
 # 📚Teaching Experience
-- Teaching Assistant, Compilation Principle, University of Chinese Academy of Sciences (Spring 2023)
 - Teaching Assistant, Compilation Principle, University of Chinese Academy of Sciences (Spring 2024)
+- Teaching Assistant, Compilation Principle, University of Chinese Academy of Sciences (Spring 2023)
 
-# 💻 Internships
-- *2021.09 - 2022.06*, Huawei, China.
-- *2024.11 - 2026.05*, Ant Group, China.
+# 🎓 Education and Experience
+- **2026.05 – Present**, Postdoctoral Fellow, UNSW Sydney.
+- **2024.11 – 2026.05**, Research Intern, Ant Group.
+- **2020.09 – 2025.12**, Ph.D., ICT, CAS.
+- **2021.09 – 2022.06**, Research Intern, Huawei.
+- **2016.09 – 2020.06**, Bachelor's Degree, SDUST.
