@@ -89,9 +89,7 @@ by Zhikun Wu, Honghui Shang, Yangjun Wu, **Zhongcheng Zhang**, Ying Liu, Yuyang 
 
 # 🎶 Beyond Research
 
-If you have made it this far, let me share something beyond computer science: the Guqin (古琴), an ancient Chinese seven-stringed instrument that I enjoy playing.
-
-With a history spanning more than 3,000 years, the Guqin is more than a musical instrument. It is deeply rooted in Chinese philosophy, literature, and intellectual traditions, and has long served as a means of self-cultivation and connecting with nature.
+If you have made it this far, let me share something beyond computer science: the guqin (古琴), an ancient Chinese seven-stringed instrument. Outside of research, I enjoy playing and listening to guqin music as a way to unwind. With a history spanning more than 3,000 years, the guqin holds a special place in Chinese culture. Deeply rooted in philosophy, literature, and intellectual traditions, it has long served as a means of self-cultivation and connecting with nature.
 
 For those curious about its history and cultural significance, I highly recommend [Qin (古琴的故事)](https://www.silkqin.com/11misc/lindquist.htm) by the Swedish sinologist Cecilia Lindqvist (林西莉), as well as this [interview](https://www.youtube.com/watch?v=fi4K3byuMiI) with her. One of my favorite moments in the interview is her observation that traditional Chinese scholars could be Confucians by day and Taoists by night, fulfilling their responsibilities to society while seeking freedom and tranquility in their inner world.
 
