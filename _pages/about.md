@@ -95,7 +95,7 @@ With a history spanning more than 3,000 years, the guqin holds a special place i
 
 For those curious about its history and cultural significance, I highly recommend [Qin (古琴的故事)](https://www.silkqin.com/11misc/lindquist.htm) by the Swedish sinologist Cecilia Lindqvist (林西莉), as well as this [interview](https://www.youtube.com/watch?v=fi4K3byuMiI) with her. What particularly resonates with me is her observation that traditional Chinese scholars could be Confucians by day and Taoists by night, fulfilling their responsibilities to society while seeking freedom and tranquility in their inner world.
 
-Here are some traditional Guqin pieces I would recommend:
+Here are some traditional guqin pieces I would recommend:
 
 - [Flowing Streams (流水)](https://www.youtube.com/watch?v=Ninn-CfAMy8) — From gentle mountain streams to powerful rivers, the music captures the many forms of flowing water. Guan Pinghu's recording was included on the [Voyager Golden Records](https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/) in 1977.
 
