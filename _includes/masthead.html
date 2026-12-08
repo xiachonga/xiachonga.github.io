@@ -6,7 +6,17 @@
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="{{ '/#about-me' | relative_url }}" target="_self">Homepage</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}" target="_self">{{ link.title }}</a></li>
+            <li class="masthead__menu-item">
+              <a href="{{ link.url | relative_url }}" target="_self"
+                 {% if link.icon %}class="masthead__menu-icon-link" title="{{ link.title | escape }}" aria-label="{{ link.title | escape }}"{% endif %}>
+                {% if link.icon %}
+                  <span aria-hidden="true">{{ link.icon | escape }}</span>
+                  <span class="masthead__menu-icon-label">{{ link.title | escape }}</span>
+                {% else %}
+                  {{ link.title }}
+                {% endif %}
+              </a>
+            </li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>

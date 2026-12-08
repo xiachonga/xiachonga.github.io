@@ -204,6 +204,15 @@
   .visible-links {
     display: table;
 
+    .masthead__menu-icon-link {
+      min-width: 1.5rem;
+      text-align: center;
+    }
+
+    .masthead__menu-icon-label {
+      display: none;
+    }
+
     li {
       display: table-cell;
       vertical-align: middle;
