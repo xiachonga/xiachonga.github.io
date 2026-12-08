@@ -9,10 +9,7 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body{% if page.background_image %} class="has-page-background"{% endif %}>
-    {% if page.background_image %}
-      <img class="page__backdrop" src="{{ page.background_image | relative_url }}" alt="" decoding="async">
-    {% endif %}
+  <body>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}

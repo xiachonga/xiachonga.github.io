@@ -1,7 +1,8 @@
 ---
 permalink: /beyond-research/
 title: "Beyond Research"
-background_image: /images/guqin-landscape.jpg
+avatar: /images/guqin-avatar.jpg
+avatar_alt: "Painting of a figure carrying a guqin"
 ---
 
 # 🎶 Beyond Research
