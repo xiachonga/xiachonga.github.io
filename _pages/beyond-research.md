@@ -5,9 +5,7 @@ title: "Beyond Research"
 
 # 🎶 Beyond Research
 
-Thanks for following your curiosity. Let me share something beyond computer science and perhaps even beyond words.
-
-The guqin (古琴) is an ancient Chinese seven-stringed instrument. Outside of research, I enjoy playing and listening to guqin music as a way to unwind.
+Thanks for following your curiosity. Let me share something beyond computer science, and perhaps even beyond words: the guqin (古琴), an ancient Chinese seven-stringed instrument. Outside of research, I enjoy playing and listening to guqin music as a way to unwind.
 
 With a history spanning more than 3,000 years, the guqin holds a special place in Chinese culture. Deeply rooted in philosophy, literature, and intellectual traditions, it has long served as a means of self-cultivation and connecting with nature, expressing what words alone cannot convey.
 
