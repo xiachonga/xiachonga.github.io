@@ -23,10 +23,9 @@ My research interests lie in compilers, computer architecture, and computer syst
 
 # 💡 Research Philosophy
 
-<div style="background-color: #f5f6f7;
-            border-left: 4px solid #969da3;
-            border-radius: 3px;
-            padding: 1em 1.5em;
+<div style="border-left: 4px solid #969da3;
+            border-radius: 2px;
+            padding: 0.5em 1.2em;
             margin: 1em 0;
             text-align: left;">
 
