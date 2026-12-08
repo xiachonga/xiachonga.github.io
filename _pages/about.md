@@ -89,24 +89,50 @@ by Zhikun Wu, Honghui Shang, Yangjun Wu, **Zhongcheng Zhang**, Ying Liu, Yuyang 
 
 # 🎶 Beyond Research
 
-If you have made it this far, let me share something beyond computer science: the guqin (古琴), an ancient Chinese seven-stringed instrument. Outside of research, I enjoy playing and listening to guqin music as a way to unwind. With a history spanning more than 3,000 years, the guqin holds a special place in Chinese culture. Deeply rooted in philosophy, literature, and intellectual traditions, it has long served as a means of self-cultivation and connecting with nature.
+<div style="border-left: 4px solid #969da3;
+            border-radius: 2px;
+            padding: 0.5em 1.2em;
+            margin: 1em 0;
+            text-align: left;">
+
+  <div style="font-family: Georgia, serif;
+              font-size: 1.15em;
+              font-style: italic;">
+    In these things there lies a deep meaning;<br>
+    Yet when we would express it, words suddenly fail us.
+  </div>
+
+  <div style="margin-top: 0.5em;">
+    此中有真意，欲辨已忘言。
+  </div>
+
+  <div style="font-size: 0.85em;
+              color: #777;
+              margin-top: 0.6em;">
+    — Tao Yuanming (陶渊明), <em>Drinking Wine V</em>,
+    translated by Arthur Waley (1918)
+  </div>
+
+</div>
+
+If you have made it this far, let me share something beyond computer science, and perhaps even beyond words: the guqin (古琴), an ancient Chinese seven-stringed instrument. Outside of research, I enjoy playing and listening to guqin music as a way to unwind. With a history spanning more than 3,000 years, the guqin holds a special place in Chinese culture. Deeply rooted in philosophy, literature, and intellectual traditions, it has long served as a means of self-cultivation and connecting with nature, expressing what words alone cannot convey.
 
 For those curious about its history and cultural significance, I highly recommend [Qin (古琴的故事)](https://www.silkqin.com/11misc/lindquist.htm) by the Swedish sinologist Cecilia Lindqvist (林西莉), as well as this [interview](https://www.youtube.com/watch?v=fi4K3byuMiI) with her. One of my favorite moments in the interview is her observation that traditional Chinese scholars could be Confucians by day and Taoists by night, fulfilling their responsibilities to society while seeking freedom and tranquility in their inner world.
 
 Here are some traditional Guqin pieces I would recommend:
 
-- [**Flowing Water (流水)**](https://www.youtube.com/watch?v=Ninn-CfAMy8) — From gentle mountain streams to powerful rivers, the music captures the many forms of flowing water. Guan Pinghu's recording was included on the Voyager Golden Records in 1977.
+- [Flowing Water (流水)](https://www.youtube.com/watch?v=Ninn-CfAMy8) — From gentle mountain streams to powerful rivers, the music captures the many forms of flowing water. Guan Pinghu's recording was included on the Voyager Golden Records in 1977.
 
-- [**Drunken Ecstasy (酒狂)**](https://www.youtube.com/watch?v=6lk918gBiXA) — Wild yet composed, expressing the desire to escape worldly troubles while remaining true to oneself.
+- [Drunken Ecstasy (酒狂)](https://www.youtube.com/watch?v=6lk918gBiXA) — Wild yet composed, expressing the desire to escape worldly troubles while remaining true to oneself.
 
-- [**Wild Geese Descending on the Sandbank (平沙落雁)**](https://www.youtube.com/watch?v=WkGHBT0F-O4) — Embodies the traditional Guqin aesthetic of purity, subtlety, simplicity, and depth.
+- [Wild Geese Descending on the Sandbank (平沙落雁)](https://www.youtube.com/watch?v=WkGHBT0F-O4) — Embodies the traditional Guqin aesthetic of purity, subtlety, simplicity, and depth.
 
-- [**The Drunken Fisherman's Evening Song (醉渔唱晚)**](https://www.youtube.com/watch?v=B16g4yRKahA) — Lively and free-spirited, capturing the carefree life of a fisherman singing at dusk.
+- [The Drunken Fisherman's Evening Song (醉渔唱晚)](https://www.youtube.com/watch?v=B16g4yRKahA) — Lively and free-spirited, capturing the carefree life of a fisherman singing at dusk.
 
-- [**Prelude to a Beautiful Night (良宵引)**](https://www.youtube.com/watch?v=cgcmLAyLg_4) — Short and elegant, with the quiet beauty of a peaceful evening.
+- [Prelude to a Beautiful Night (良宵引)](https://www.youtube.com/watch?v=cgcmLAyLg_4) — Short and elegant, with the quiet beauty of a peaceful evening.
 
-- [**Autumn Thoughts at Dongting Lake (洞庭秋思)**](https://www.youtube.com/watch?v=ElmR3VDY-44) — Evokes the vast autumn scenery of Dongting Lake and a sense of deep contemplation.
+- [Autumn Thoughts at Dongting Lake (洞庭秋思)](https://www.youtube.com/watch?v=ElmR3VDY-44) — Evokes the vast autumn scenery of Dongting Lake and a sense of deep contemplation.
 
-If traditional Guqin music feels a little unfamiliar to your ears, you might enjoy a modern arrangement instead: [**Unsullied (不染)**](https://www.youtube.com/watch?v=h0AAFhx3RmA), which has attracted over 18 million views on YouTube.
+If traditional Guqin music feels a little unfamiliar to your ears, you might enjoy a modern arrangement instead: [Unsullied (不染)](https://www.youtube.com/watch?v=h0AAFhx3RmA), which has attracted over 18 million views on YouTube.
 
 Happy listening!
