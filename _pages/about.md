@@ -123,6 +123,12 @@ Let the music speak for itself, and enjoy listening!
     Yet when we would express it, words suddenly fail us.
   </div>
 
+  <div style="font-family: 'Noto Serif SC', 'Songti SC', SimSun, serif;
+              font-size: 0.9em;
+              margin-top: 0.8em;">
+    此中有真意，欲辨已忘言。
+  </div>
+
   <div style="font-size: 0.85em;
               color: #777;
               margin-top: 0.8em;">
