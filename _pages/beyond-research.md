@@ -1,6 +1,7 @@
 ---
 permalink: /beyond-research/
 title: "Beyond Research"
+background_image: /images/guqin-landscape.jpg
 ---
 
 # 🎶 Beyond Research
