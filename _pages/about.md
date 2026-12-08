@@ -111,14 +111,7 @@ If traditional Guqin music feels a little unfamiliar to your ears, you might enj
 
 Happy listening!
 
-<div style="text-align: center; margin: 2em 0;">
-
-  <div style="font-family: Georgia, serif;
-              font-size: 3em;
-              line-height: 1;
-              color: #aaa;">
-    &ldquo;
-  </div>
+<div style="text-align: center; margin: 2.5em 0;">
 
   <div style="font-family: Georgia, serif;
               font-size: 1.15em;
@@ -129,14 +122,15 @@ Happy listening!
   </div>
 
   <div style="font-family: 'Noto Serif SC', 'Songti SC', SimSun, serif;
-              font-size: 1.1em;
+              font-size: 1.2em;
+              letter-spacing: 0.1em;
               margin-top: 0.8em;">
     此中有真意，欲辨已忘言。
   </div>
 
   <div style="font-size: 0.85em;
               color: #777;
-              margin-top: 0.8em;">
+              margin-top: 1em;">
     — Tao Yuanming (陶渊明), <em>Drinking Wine V</em>
     (c. 417 CE), translated by Arthur Waley (1918)
   </div>
