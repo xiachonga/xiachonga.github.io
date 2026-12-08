@@ -23,13 +23,25 @@ My research interests lie in compilers, computer architecture, and computer syst
 
 # 💡 Research Philosophy
 
-<div style="text-align: left; margin: 1em 0; padding: 0.5em 0;">
-  <div style="font-family: Georgia, serif; font-size: 1.15em; font-style: italic;">
-    “The limits of my language mean the limits of my world.”
+<div style="background-color: #f5f6f7;
+            border-left: 4px solid #969da3;
+            border-radius: 3px;
+            padding: 1em 1.5em;
+            margin: 1em 0;
+            text-align: left;">
+
+  <div style="font-family: Georgia, serif;
+              font-size: 1.15em;
+              font-style: italic;">
+    The limits of my language mean the limits of my world.
   </div>
-  <div style="font-size: 0.85em; color: #777; margin-top: 0.8em; padding-left: 1.5em;">
+
+  <div style="font-size: 0.85em;
+              color: #777;
+              margin-top: 0.6em;">
     — Ludwig Wittgenstein, <em>Tractatus Logico-Philosophicus</em>, 5.6
   </div>
+
 </div>
 
 Computer science is often viewed as the art of managing complexity through abstraction. Yet the role of abstraction extends beyond hiding unnecessary details: abstractions are also languages through which we express, structure, and reason about computation. I believe that **the semantic expressiveness of an abstraction shapes the boundaries of its optimization space.**
